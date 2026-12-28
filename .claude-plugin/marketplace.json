@@ -1,11 +1,18 @@
 {
   "name": "claude-mods",
-  "owner": { "name": "Cyberbeest" },
+  "owner": {
+    "name": "Cyberbeest"
+  },
   "plugins": [
     {
       "name": "run-button",
       "source": "./run-button",
       "description": "Shows a Run button above the prompt for each '! command' line Claude suggests."
+    },
+    {
+      "name": "thumbs-up",
+      "source": "./thumbs-up",
+      "description": "A button above the prompt that replies with a thumbs up"
     }
   ]
 }
